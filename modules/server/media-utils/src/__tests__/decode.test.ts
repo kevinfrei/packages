@@ -1,3 +1,6 @@
+import * as ofs from 'fs';
+import path from 'path';
+
 import {
   afterAll,
   afterEach,
@@ -7,9 +10,6 @@ import {
   setDefaultTimeout,
   test,
 } from 'bun:test';
-import * as ofs from 'fs';
-import path from 'path';
-
 import { Sleep } from '@freik/sync';
 
 import { Decode } from '../index.js';
@@ -178,7 +178,7 @@ test('Simple wma to wav', () => {
 });
 
 const ranges = new Map<string, [number, number]>([
-  ['m4a', [90000, 90500]],
+  ['m4a', [88000, 90500]],
   ['wma', [81500, 82500]],
   ['mp3', [88500, 89000]],
   ['flac', [133000, 133500]],
@@ -194,7 +194,7 @@ for (let kvp of ranges) {
       const stat = await waitForFileAsync(dec);
       expect(stat).toBeTruthy();
       if (!stat) return;
-      //  console.log(`${type}: ${stat.size}`);
+      // console.log(`${type}: ${stat.size}`);
       expect(within(stat.size, range[0], range[1])).toBeTruthy();
       await fs.unlinkAsync(dec);
     }

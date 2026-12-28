@@ -42,10 +42,12 @@
     "doc": "typedoc ./src/index.ts --readme none --tsconfig tsconfig.esm.json"
   },
   "dependencies": {
+    "@eslint/js": "^10.0.1",
     "@freik/files": "workspace:*",
-    "@freik/spawn": "workspace:*",
     "@freik/media-core": "workspace:*",
+    "@freik/spawn": "workspace:*",
     "@freik/typechk": "workspace:*",
+    "globals": "^17.15.1",
     "music-metadata": "catalog:"
   },
   "devDependencies": {

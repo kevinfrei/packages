@@ -2,18 +2,22 @@ import * as child_proc from 'child_process';
 
 type BufStr = string | Buffer;
 
-export default function (url: string): void {
-  let command = '';
+function getCommand(): string | undefined {
   const plat = process.platform;
   if (/^darwin/.test(plat)) {
-    command = 'open';
+    return 'open';
   } else if (/^win/.test(plat)) {
-    command = 'start';
+    return 'start';
   } else if (/^linux/.test(plat)) {
-    command = 'xdg-open';
-  } else {
+    return 'xdg-open';
+  }
+  return;
+}
+
+export default function (url: string): void {
+  const command = getCommand();
+  if (command === undefined) {
     console.log(`open a brower to ${url} to launch the application`);
-    return;
   }
   child_proc.exec(
     command + ' ' + url,

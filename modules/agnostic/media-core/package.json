@@ -42,6 +42,7 @@
     "doc": "typedoc ./src/index.ts --readme none --tsconfig tsconfig.esm.json"
   },
   "dependencies": {
+    "@eslint/js": "^10.0.1",
     "@freik/typechk": "workspace:*"
   },
   "devDependencies": {

@@ -44,6 +44,7 @@
     "doc": "typedoc ./src/index.ts --readme none --tsconfig tsconfig.esm.json"
   },
   "dependencies": {
+    "@eslint/js": "^10.0.1",
     "@fluentui/react-icons": "catalog:",
     "@freik/logger": "workspace:*",
     "@freik/react-tools": "workspace:*",

@@ -31,20 +31,31 @@ function makeM4aArgs(
   outputFilename: string,
   options?: Attributes,
   attrs?: Attributes | SimpleMetadata,
+  cover?: string,
 ): string[] {
-  let args: string[] = ['-w', '-o', outputFilename];
+  const args: string[] = ['-o', outputFilename];
   if (options) {
-    args = args.concat(prefixObj('-', options));
+    args.push(...prefixObj('-', options));
   }
   if (attrs) {
-    args = args.concat(prefixObj('--', attrs as Attributes));
+    args.push(...prefixObj('--', attrs as Attributes));
+  }
+  if (cover) {
+    args.push('--cover-art', cover);
   }
   args.push(wavFile);
   return args;
 }
 
-const M4a: Encoder = (wavFile, outputFilename, options, attrs) => {
-  const args = makeM4aArgs(wavFile, outputFilename, options, attrs);
+const M4a: Encoder = (
+  wavFile,
+  outputFilename,
+  options,
+  attrs,
+  cover?: string,
+) => {
+  const args = makeM4aArgs(wavFile, outputFilename, options, attrs, cover);
+  console.log('M4a args:', args);
   return SpawnResSync('faac', args);
 };
 
@@ -53,8 +64,9 @@ const M4aAsync: EncoderAsync = async (
   outputFilename,
   options,
   attrs,
+  cover?: string,
 ) => {
-  const args = makeM4aArgs(wavFile, outputFilename, options, attrs);
+  const args = makeM4aArgs(wavFile, outputFilename, options, attrs, cover);
   return await SpawnRes('faac', args);
 };
 

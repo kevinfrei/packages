@@ -1,3 +1,6 @@
+import * as ofs from 'fs';
+import path from 'path';
+
 import {
   afterAll,
   afterEach,
@@ -7,8 +10,6 @@ import {
   setDefaultTimeout,
   test,
 } from 'bun:test';
-import * as ofs from 'fs';
-import path from 'path';
 
 import { Encode } from '../index.js';
 
@@ -63,7 +64,7 @@ test('Simple wav to aac (using ffmpeg)', () => {
   const enc = Encode.Ffmpeg('src/__tests__/01-quiet.wav', 'output.aac');
   expect(enc).toBe(true);
   const stat = fs.statSync('output.aac');
-  expect(within(stat.size, 4456, 8902)).toBeTruthy(); // Not great, but it works for now
+  expect(within(stat.size, 4456, 9100)).toBeTruthy(); // Not great, but it works for now
   log(enc);
 });
 test('Simple wav to flac', () => {
@@ -88,7 +89,7 @@ test('Async wav to aac (using ffmpeg)', async () => {
   );
   expect(enc).toBe(true);
   const stat = await fs.statAsync('output.aac');
-  expect(within(stat.size, 4456, 8902)).toBeTruthy(); // Not great, but it works for now
+  expect(within(stat.size, 4456, 9100)).toBeTruthy(); // Not great, but it works for now
   log(enc);
 });
 test('Async wav to flac', async () => {

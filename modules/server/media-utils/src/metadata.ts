@@ -81,18 +81,17 @@ export async function FromFileAsync(
     !hasStrField(metadata, 'title') ||
     !hasStrField(metadata, 'album') ||
     !hasStrField(metadata, 'artist') ||
-    !hasField(metadata, 'track') ||
-    !hasFieldType(metadata.track, 'no', isNumber)
+    !hasFieldType(metadata, 'trackNumber', isNumber)
   ) {
     /* istanbul ignore next */
     return;
   }
   const title = metadata.title.trim();
-  const track = metadata.track.no.toString().trim();
+  const track = metadata.trackNumber.toString().trim();
   const album = metadata.album.trim();
   let artist = metadata.artist.trim();
   // TODO: This isn't configured for the new metadata module I've switched to
-  let albumPerformer = hasStrField(metadata, 'Album_Performer')
+  const albumPerformer = hasStrField(metadata, 'Album_Performer')
     ? metadata.Album_Performer.trim()
     : '';
 
@@ -102,13 +101,13 @@ export async function FromFileAsync(
 
   if (asplit.length === 2 && asplit[0].trim() === asplit[1].trim()) {
     /* istanbul ignore next */
-    artist = asplit[0].trim();
+    artist = asplit[0].trim(); // eslint-disable-line no-useless-assignment
   }
 
   const [updateArtist, acomp] = checkVa(asplit);
   artist = updateArtist;
-  const [updateAlbumPerformer, pcomp] = checkVa(psplit);
-  albumPerformer = updateAlbumPerformer;
+  const [, /*updateAlbumPerformer*/ pcomp] = checkVa(psplit);
+  // albumPerformer = updateAlbumPerformer;
   const result: SimpleMetadata = {
     artist,
     album,

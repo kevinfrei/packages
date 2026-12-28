@@ -1,9 +1,4 @@
-import {
-  Attributes,
-  FullMetadata,
-  Metadata as oldMetadata,
-  SimpleMetadata,
-} from '@freik/media-core';
+import { Attributes, FullMetadata, SimpleMetadata } from '@freik/media-core';
 import type { SimpleObject, typecheck } from '@freik/typechk';
 
 // A function type for decoding audio

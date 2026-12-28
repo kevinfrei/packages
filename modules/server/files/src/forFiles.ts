@@ -150,44 +150,43 @@ export async function ForFiles(
       }
     } else if (st.isDirectory() && !isHidden(i, skipHiddenFolders, hideDots)) {
       // For directories in the queue, we walk all their files
-      let dirents: fs.Dirent[] | null = null;
       try {
-        dirents = await fsp.readdir(i, { withFileTypes: true });
+        const dirents = await fsp.readdir(i, { withFileTypes: true });
+        /* istanbul ignore if */
+        if (!dirents) {
+          continue;
+        }
+        for (const dirent of dirents) {
+          try {
+            if (dirent.isSymbolicLink() && followSymlinks) {
+              const ap = await fsp.realpath(PathUtil.Join(i, dirent.name));
+              const lst = await fsp.stat(ap);
+              if (lst.isFile()) {
+                worklist.push(ap);
+              } else if (lst.isDirectory()) {
+                if (await callMaybeFunc(recurse, ap)) {
+                  worklist.push(ap);
+                }
+              }
+            } else if (dirent.isDirectory() || dirent.isFile()) {
+              const fullPath = PathUtil.Join(i, dirent.name);
+              if (!dirent.isDirectory()) {
+                worklist.push(fullPath);
+              } else {
+                if (await callMaybeFunc(recurse, fullPath)) {
+                  worklist.push(fullPath);
+                }
+              }
+            }
+          } catch /* istanbul ignore next */ {
+            err('Unable to process dirent:');
+            err(dirent);
+            continue;
+          }
+        }
       } catch /* istanbul ignore next */ {
         err(`Unable to read ${i || '<unknown>'}`);
         continue;
-      }
-      /* istanbul ignore if */
-      if (!dirents) {
-        continue;
-      }
-      for (const dirent of dirents) {
-        try {
-          if (dirent.isSymbolicLink() && followSymlinks) {
-            const ap = await fsp.realpath(PathUtil.Join(i, dirent.name));
-            const lst = await fsp.stat(ap);
-            if (lst.isFile()) {
-              worklist.push(ap);
-            } else if (lst.isDirectory()) {
-              if (await callMaybeFunc(recurse, ap)) {
-                worklist.push(ap);
-              }
-            }
-          } else if (dirent.isDirectory() || dirent.isFile()) {
-            const fullPath = PathUtil.Join(i, dirent.name);
-            if (!dirent.isDirectory()) {
-              worklist.push(fullPath);
-            } else {
-              if (await callMaybeFunc(recurse, fullPath)) {
-                worklist.push(fullPath);
-              }
-            }
-          }
-        } catch /* istanbul ignore next */ {
-          err('Unable to process dirent:');
-          err(dirent);
-          continue;
-        }
       }
     }
   }
@@ -259,36 +258,35 @@ export function ForFilesSync(
       }
     } else if (st.isDirectory() && !isHidden(i, skipHiddenFolders, hideDots)) {
       // For directories in the queue, we walk all their files
-      let dirents: fs.Dirent[] | null = null;
       try {
-        dirents = fs.readdirSync(i, { withFileTypes: true });
+        const dirents = fs.readdirSync(i, { withFileTypes: true });
+        /* istanbul ignore if */
+        if (!dirents) {
+          continue;
+        }
+        for (const dirent of dirents) {
+          try {
+            if (dirent.isSymbolicLink() && followSymlinks) {
+              const ap = fs.realpathSync(PathUtil.Join(i, dirent.name));
+              const lst = fs.statSync(ap);
+              if ((lst.isDirectory() && recurse(ap)) || lst.isFile()) {
+                worklist.push(ap);
+              }
+            } else if (dirent.isDirectory() || dirent.isFile()) {
+              const fullPath = PathUtil.Join(i, dirent.name);
+              if (dirent.isFile() || recurse(fullPath)) {
+                worklist.push(fullPath);
+              }
+            }
+          } catch /* istanbul ignore next */ {
+            err('Unable to process dirent:');
+            err(dirent);
+            continue;
+          }
+        }
       } catch /* istanbul ignore next */ {
         err(`Unable to read ${i || '<unknown>'}`);
         continue;
-      }
-      /* istanbul ignore if */
-      if (!dirents) {
-        continue;
-      }
-      for (const dirent of dirents) {
-        try {
-          if (dirent.isSymbolicLink() && followSymlinks) {
-            const ap = fs.realpathSync(PathUtil.Join(i, dirent.name));
-            const lst = fs.statSync(ap);
-            if ((lst.isDirectory() && recurse(ap)) || lst.isFile()) {
-              worklist.push(ap);
-            }
-          } else if (dirent.isDirectory() || dirent.isFile()) {
-            const fullPath = PathUtil.Join(i, dirent.name);
-            if (dirent.isFile() || recurse(fullPath)) {
-              worklist.push(fullPath);
-            }
-          }
-        } catch /* istanbul ignore next */ {
-          err('Unable to process dirent:');
-          err(dirent);
-          continue;
-        }
       }
     }
   }
@@ -321,51 +319,50 @@ export async function ForDirs(
     const st = await fsp.stat(i);
     if (st.isDirectory() && !isHidden(i, skipHiddenFolders, hideDots)) {
       // For directories in the queue, we put all their dirs on the queue
-      let dirents: fs.Dirent[] | null = null;
       try {
-        dirents = await fsp.readdir(i, { withFileTypes: true });
+        const dirents = await fsp.readdir(i, { withFileTypes: true });
+        /* istanbul ignore if */
+        if (!dirents) {
+          continue;
+        }
+        for (const dirent of dirents) {
+          try {
+            if (dirent.isSymbolicLink() && followSymlinks) {
+              const symFullPath = PathUtil.Join(i, dirent.name);
+              const ap = await fsp.realpath(symFullPath);
+              const lst = await fsp.stat(ap);
+              if (lst.isDirectory()) {
+                if ((await callMaybeFunc(dirProcessor, symFullPath)) !== true) {
+                  overallResult = false;
+                  if (!keepGoing) {
+                    return false;
+                  }
+                } else if (await callMaybeFunc(recurse, ap)) {
+                  worklist.push(ap);
+                }
+              }
+            } else if (dirent.isDirectory()) {
+              const fullPath = PathUtil.Join(i, dirent.name);
+              if (dirent.isDirectory()) {
+                if ((await callMaybeFunc(dirProcessor, fullPath)) !== true) {
+                  overallResult = false;
+                  if (!keepGoing) {
+                    return false;
+                  }
+                } else if (await callMaybeFunc(recurse, fullPath)) {
+                  worklist.push(fullPath);
+                }
+              }
+            }
+          } catch /* istanbul ignore next */ {
+            err('Unable to process dirent:');
+            err(dirent);
+            continue;
+          }
+        }
       } catch /* istanbul ignore next */ {
         err(`Unable to read ${i || '<unknown>'}`);
         continue;
-      }
-      /* istanbul ignore if */
-      if (!dirents) {
-        continue;
-      }
-      for (const dirent of dirents) {
-        try {
-          if (dirent.isSymbolicLink() && followSymlinks) {
-            const symFullPath = PathUtil.Join(i, dirent.name);
-            const ap = await fsp.realpath(symFullPath);
-            const lst = await fsp.stat(ap);
-            if (lst.isDirectory()) {
-              if ((await callMaybeFunc(dirProcessor, symFullPath)) !== true) {
-                overallResult = false;
-                if (!keepGoing) {
-                  return false;
-                }
-              } else if (await callMaybeFunc(recurse, ap)) {
-                worklist.push(ap);
-              }
-            }
-          } else if (dirent.isDirectory()) {
-            const fullPath = PathUtil.Join(i, dirent.name);
-            if (dirent.isDirectory()) {
-              if ((await callMaybeFunc(dirProcessor, fullPath)) !== true) {
-                overallResult = false;
-                if (!keepGoing) {
-                  return false;
-                }
-              } else if (await callMaybeFunc(recurse, fullPath)) {
-                worklist.push(fullPath);
-              }
-            }
-          }
-        } catch /* istanbul ignore next */ {
-          err('Unable to process dirent:');
-          err(dirent);
-          continue;
-        }
       }
     }
   }

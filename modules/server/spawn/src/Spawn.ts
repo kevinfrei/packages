@@ -96,12 +96,14 @@ export async function SpawnRes(
   if (!args) {
     args = [];
   }
+  /*  
   let opts = options;
   if (!opts) {
     opts = { cwd: process.cwd(), stdio: ['pipe', 'pipe', 'pipe'] };
   } else if (!opts.cwd) {
     opts.cwd = process.cwd();
   }
+  */
   const spRes = await Spawn(command, args, options);
   if (!spRes.error && !spRes.status) {
     // && !spRes.stderr.toString()) {

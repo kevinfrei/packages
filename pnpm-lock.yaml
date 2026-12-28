@@ -367,8 +367,8 @@ importers:
         version: 13.9.0
     devDependencies:
       '@babel/eslint-parser':
-        specifier: ^7.29.20
-        version: 7.29.20(@babel/core@7.29.21(supports-color@8.1.1))(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
+        specifier: ^8.1.8
+        version: 8.1.8(@babel/core@8.1.9)(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
       '@eslint/eslintrc':
         specifier: ^3.3.7
         version: 3.3.7(supports-color@8.1.1)
@@ -436,7 +436,7 @@ importers:
         specifier: ^7.37.5
         version: 7.37.5(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
       eslint-plugin-react-hooks:
-        specifier: ^7.0.1
+        specifier: ^7.1.1
         version: 7.1.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))(supports-color@8.1.1)
       happy-dom:
         specifier: ^21.0.4
@@ -455,7 +455,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       react-scripts:
         specifier: ^5.0.1
-        version: 5.0.1(@babel/plugin-syntax-flow@7.29.17(@babel/core@7.29.21(supports-color@8.1.1)))(@babel/plugin-transform-react-jsx@7.29.17(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1))(@types/babel__core@7.20.5)(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(debug@4.4.3(supports-color@8.1.1))(esbuild@0.28.2)(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))(html-minifier-terser@6.1.0)(react@19.3.1)(supports-color@8.1.1)(svgo@2.8.4)(type-fest@0.21.3)(typescript@6.0.3)(yaml@2.9.1)
+        version: 5.0.1(@babel/plugin-syntax-flow@7.29.17(@babel/core@8.1.9))(@babel/plugin-transform-react-jsx@7.29.17(@babel/core@8.1.9)(supports-color@8.1.1))(@types/babel__core@7.20.5)(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(debug@4.4.3(supports-color@8.1.1))(esbuild@0.28.2)(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))(html-minifier-terser@6.1.0)(react@19.3.1)(supports-color@8.1.1)(svgo@2.8.4)(type-fest@0.21.3)(typescript@6.0.3)(yaml@2.9.1)
       turbo:
         specifier: ^2.11.17
         version: 2.11.17
@@ -474,6 +474,9 @@ importers:
 
   modules/agnostic/containers:
     dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
       '@freik/helpers':
         specifier: workspace:*
         version: link:../helpers
@@ -514,6 +517,9 @@ importers:
 
   modules/agnostic/helpers:
     dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
       '@freik/typechk':
         specifier: workspace:*
         version: link:../typechk
@@ -547,6 +553,10 @@ importers:
         version: 6.0.3
 
   modules/agnostic/iter:
+    dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
     devDependencies:
       '@babel/eslint-parser':
         specifier: catalog:dev
@@ -578,6 +588,9 @@ importers:
 
   modules/agnostic/logger:
     dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
       debug:
         specifier: 'catalog:'
         version: 4.4.3(supports-color@8.1.1)
@@ -615,6 +628,9 @@ importers:
 
   modules/agnostic/media-core:
     dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
       '@freik/typechk':
         specifier: workspace:*
         version: link:../typechk
@@ -639,6 +655,10 @@ importers:
         version: 6.0.3
 
   modules/agnostic/search:
+    dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
     devDependencies:
       '@babel/eslint-parser':
         specifier: catalog:dev
@@ -669,6 +689,10 @@ importers:
         version: 6.0.3
 
   modules/agnostic/seqnum:
+    dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
     devDependencies:
       '@babel/eslint-parser':
         specifier: catalog:dev
@@ -700,6 +724,9 @@ importers:
 
   modules/agnostic/sync:
     dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
       '@freik/containers':
         specifier: workspace:*
         version: link:../containers
@@ -739,6 +766,10 @@ importers:
         version: 6.0.3
 
   modules/agnostic/text:
+    dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
     devDependencies:
       '@babel/eslint-parser':
         specifier: catalog:dev
@@ -769,6 +800,10 @@ importers:
         version: 6.0.3
 
   modules/agnostic/typechk:
+    dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
     devDependencies:
       '@babel/eslint-parser':
         specifier: catalog:dev
@@ -803,6 +838,9 @@ importers:
 
   modules/server/data-store:
     dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
       '@freik/files':
         specifier: workspace:*
         version: link:../files
@@ -824,6 +862,9 @@ importers:
       '@freik/typechk':
         specifier: workspace:*
         version: link:../../agnostic/typechk
+      globals:
+        specifier: ^17.15.1
+        version: 17.15.1
     devDependencies:
       '@eslint/eslintrc':
         specifier: catalog:dev
@@ -852,9 +893,15 @@ importers:
 
   modules/server/detect:
     dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
       '@freik/typechk':
         specifier: workspace:*
         version: link:../../agnostic/typechk
+      globals:
+        specifier: ^17.15.1
+        version: 17.15.1
     devDependencies:
       '@eslint/eslintrc':
         specifier: catalog:dev
@@ -880,6 +927,9 @@ importers:
 
   modules/server/files:
     dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
       '@freik/containers':
         specifier: workspace:*
         version: link:../../agnostic/containers
@@ -895,6 +945,9 @@ importers:
       '@freik/typechk':
         specifier: workspace:*
         version: link:../../agnostic/typechk
+      globals:
+        specifier: ^17.15.1
+        version: 17.15.1
     devDependencies:
       '@eslint/eslintrc':
         specifier: catalog:dev
@@ -920,9 +973,15 @@ importers:
 
   modules/server/git:
     dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
       '@freik/typechk':
         specifier: workspace:*
         version: link:../../agnostic/typechk
+      globals:
+        specifier: ^17.15.1
+        version: 17.15.1
     devDependencies:
       '@eslint/eslintrc':
         specifier: catalog:dev
@@ -948,6 +1007,9 @@ importers:
 
   modules/server/media-utils:
     dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
       '@freik/files':
         specifier: workspace:*
         version: link:../files
@@ -960,6 +1022,9 @@ importers:
       '@freik/typechk':
         specifier: workspace:*
         version: link:../../agnostic/typechk
+      globals:
+        specifier: ^17.15.1
+        version: 17.15.1
       music-metadata:
         specifier: 'catalog:'
         version: 13.9.0
@@ -990,6 +1055,13 @@ importers:
         version: 6.0.3
 
   modules/server/open-browser:
+    dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
+      globals:
+        specifier: ^17.15.1
+        version: 17.15.1
     devDependencies:
       '@eslint/eslintrc':
         specifier: catalog:dev
@@ -1014,6 +1086,13 @@ importers:
         version: 6.0.3
 
   modules/server/spawn:
+    dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
+      globals:
+        specifier: ^17.15.1
+        version: 17.15.1
     devDependencies:
       '@eslint/eslintrc':
         specifier: catalog:dev
@@ -1039,9 +1118,15 @@ importers:
 
   modules/server/watchers:
     dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
       '@freik/typechk':
         specifier: workspace:*
         version: link:../../agnostic/typechk
+      globals:
+        specifier: ^17.15.1
+        version: 17.15.1
     devDependencies:
       '@eslint/eslintrc':
         specifier: catalog:dev
@@ -1067,6 +1152,9 @@ importers:
 
   modules/www/fluent9-tools:
     dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
       '@fluentui/react-icons':
         specifier: 'catalog:'
         version: 2.0.348(react@19.3.1)
@@ -1152,6 +1240,9 @@ importers:
 
   modules/www/fluentui-tools:
     dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
       '@freik/logger':
         specifier: workspace:*
         version: link:../../agnostic/logger
@@ -1234,6 +1325,9 @@ importers:
 
   modules/www/react-tools:
     dependencies:
+      '@eslint/js':
+        specifier: ^10.0.1
+        version: 10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
       '@freik/logger':
         specifier: workspace:*
         version: link:../../agnostic/logger
@@ -1335,6 +1429,13 @@ packages:
       }
     engines: { node: '>=6.9.0' }
 
+  '@babel/code-frame@8.1.8':
+    resolution:
+      {
+        integrity: sha512-hGrKOLATDcAKhbZEZOvVCXmdPaDKNoD415hYBRtZ8uzfDmibQ9kYYOnemmQ/jQMrcocBrZc2cXuSyEjQB3+6nw==,
+      }
+    engines: { node: ^22.18.0 || >=24.11.0 }
+
   '@babel/compat-data@7.29.17':
     resolution:
       {
@@ -1342,12 +1443,26 @@ packages:
       }
     engines: { node: '>=6.9.0' }
 
+  '@babel/compat-data@8.1.7':
+    resolution:
+      {
+        integrity: sha512-gOxeOLcQCvKeFPhzN1Z4prY+x5nHSCOPEj5Qs7VgL5LwVum2EMzh0C+cgNM02LHhSaJFIQu69LcHwF0cQqKixQ==,
+      }
+    engines: { node: ^22.18.0 || >=24.11.0 }
+
   '@babel/core@7.29.21':
     resolution:
       {
         integrity: sha512-WD4kaNmOSQGaxkOK22xRSuTBuiMmzUkyikrdDB7chb6WGJjhK+WGoKDWzZYMP7cq7/NLKLhRILEjkS04CgDSxg==,
       }
     engines: { node: '>=6.9.0' }
+
+  '@babel/core@8.1.9':
+    resolution:
+      {
+        integrity: sha512-O6KiOenOU86KVgv+93zq8QKLvg1pljxWHMApSi2wdWC7ZV4Mgt/v7htasbYWsBh4OMLCNVQqgJX5ALYl93l68g==,
+      }
+    engines: { node: ^22.18.0 || >=24.11.0 }
 
   '@babel/eslint-parser@7.29.20':
     resolution:
@@ -1359,12 +1474,29 @@ packages:
       '@babel/core': ^7.11.0
       eslint: ^7.5.0 || ^8.0.0 || ^9.0.0
 
+  '@babel/eslint-parser@8.1.8':
+    resolution:
+      {
+        integrity: sha512-PZPbPEMsiDYm/7XkqDTZIrwtDc7EI2uy9xM1jGH4WCfvB5wQ8u+2ZTYx+KYkD1e5Ys4k9Qf+SPbhKsifw4kLDQ==,
+      }
+    engines: { node: ^22.18.0 || >=24.11.0 }
+    peerDependencies:
+      '@babel/core': ^8.0.0
+      eslint: ^9.0.0 || ^10.0.0
+
   '@babel/generator@7.29.21':
     resolution:
       {
         integrity: sha512-XTvECOgxeSxxAn7QIbxC9yVz/FfQ1V3OTu/KXvPMT3oueG3BOHToGVlvRRt2FYV+dXiecxQ5Cc+MbcbQ8QKaBw==,
       }
     engines: { node: '>=6.9.0' }
+
+  '@babel/generator@8.1.9':
+    resolution:
+      {
+        integrity: sha512-Xifz+mfkJT1FhZ2H5UhimkjQ1vn97uJPaKWL5UQcm7EIHFzIOiO39xuhjAS58oe/nT0xvNs96+B2rbuQ/Ydiqg==,
+      }
+    engines: { node: ^22.18.0 || >=24.11.0 }
 
   '@babel/helper-annotate-as-pure@7.29.17':
     resolution:
@@ -1379,6 +1511,13 @@ packages:
         integrity: sha512-6uFqkZstBw0lSRaEr/7HNuqURHubX4BvnN0FbbIBNFa5/nUcKLp5AFubCcUlbik9mI/Ztsz3mdjjpqoF3dVqrA==,
       }
     engines: { node: '>=6.9.0' }
+
+  '@babel/helper-compilation-targets@8.1.5':
+    resolution:
+      {
+        integrity: sha512-9Sf3WnKz3YU9FsVQX8Xh/djO6pRRS4uUVPsLfm2npMlHIPxweMsXcZmMspkaLmwsA6edrHw4WmmOKQawgjc8mA==,
+      }
+    engines: { node: ^22.18.0 || >=24.11.0 }
 
   '@babel/helper-create-class-features-plugin@7.29.20':
     resolution:
@@ -1412,6 +1551,13 @@ packages:
         integrity: sha512-SeQUwFlH8hH1vjUmBFeqwxt6Nsjp01MKEZOtZPJ86lpA4GBdb/o0dShjC+Awf7v74/+84KIL1RiJ4TOJj6gU+A==,
       }
     engines: { node: '>=6.9.0' }
+
+  '@babel/helper-globals@8.1.7':
+    resolution:
+      {
+        integrity: sha512-2JrqTL6rVuypSl7S124PRHaqZd1oKcwpoK+jCC27YSE0ecHLKL1SV/ZkqXj3nEAK3VoH411VwHfrFL17ynzm5Q==,
+      }
+    engines: { node: ^22.18.0 || >=24.11.0 }
 
   '@babel/helper-member-expression-to-functions@7.29.18':
     resolution:
@@ -1482,6 +1628,13 @@ packages:
       }
     engines: { node: '>=6.9.0' }
 
+  '@babel/helper-string-parser@8.1.8':
+    resolution:
+      {
+        integrity: sha512-yChLiSYYpijYyl5NaJLhLMhO6gklmgKBG1BwibczlNPZ1U2PHMbv/y32xaHRabHOYVnicMkJdjRuXz0YrEXrjA==,
+      }
+    engines: { node: ^22.18.0 || >=24.11.0 }
+
   '@babel/helper-validator-identifier@7.29.20':
     resolution:
       {
@@ -1489,12 +1642,26 @@ packages:
       }
     engines: { node: '>=6.9.0' }
 
+  '@babel/helper-validator-identifier@8.1.8':
+    resolution:
+      {
+        integrity: sha512-AsMTyD+ItvJOXOuGcAWztopWLgcJ1lm8EJzuaPLRF73jsQoQav09idG8ytLXKVixDZuaaU/x0Udp8+c9ixlj9w==,
+      }
+    engines: { node: ^22.18.0 || >=24.11.0 }
+
   '@babel/helper-validator-option@7.29.17':
     resolution:
       {
         integrity: sha512-Pr+bjfbd4TYVax16KyHVyElTnid5nbWQWQvA/dPlESoKVZ8B4eTAUhoqug/mtD9hWAEgIQIOyvjUBMI9HjdrGw==,
       }
     engines: { node: '>=6.9.0' }
+
+  '@babel/helper-validator-option@8.1.5':
+    resolution:
+      {
+        integrity: sha512-56nVERcpvmUXKOZTalX2CY2AC1/TXGAzXOsvheWYbxOXOJQHHk3SaB5ONz/DNDt/dLeJ/eXhLPn8L3pvCKJA4A==,
+      }
+    engines: { node: ^22.18.0 || >=24.11.0 }
 
   '@babel/helper-wrap-function@7.29.18':
     resolution:
@@ -1510,12 +1677,27 @@ packages:
       }
     engines: { node: '>=6.9.0' }
 
+  '@babel/helpers@8.1.8':
+    resolution:
+      {
+        integrity: sha512-X3tVP0Napyf0bR+M0WiaIUldHl6dQrNeu7V0ASxELae48GeW3SKk3WXcHEbUcC7dZxVm951NlkvTxQpTumUsbQ==,
+      }
+    engines: { node: ^22.18.0 || >=24.11.0 }
+
   '@babel/parser@7.29.21':
     resolution:
       {
         integrity: sha512-PBD4t1z/yythmTKxpfqMBzoILri96GfWiGk/oB9N6D9dRdX+8MRgv7SWuS2JKGMgqzPv8OmCRjQndxa0y9km7Q==,
       }
     engines: { node: '>=6.0.0' }
+    hasBin: true
+
+  '@babel/parser@8.1.9':
+    resolution:
+      {
+        integrity: sha512-TzWdWYNtpmAFzJ/CVivK0FpOSUuh0DpYrPYFPp7jFv3TzNEmPJwLDtPXLx/4owCcQPQTdvIFJDRIl6Xpf5fmXw==,
+      }
+    engines: { node: ^22.18.0 || >=24.11.0 }
     hasBin: true
 
   '@babel/plugin-bugfix-firefox-class-in-computed-class-key@7.29.17':
@@ -2435,6 +2617,13 @@ packages:
       }
     engines: { node: '>=6.9.0' }
 
+  '@babel/template@8.1.5':
+    resolution:
+      {
+        integrity: sha512-TQ93WXLEzq68PqHYWlw/vvB73czGWcwWM0zTwvojSrXcf08hMormBOzGWeYAUt0d1RhzususbwCmF9WAynnPdQ==,
+      }
+    engines: { node: ^22.18.0 || >=24.11.0 }
+
   '@babel/traverse@7.29.20':
     resolution:
       {
@@ -2442,12 +2631,26 @@ packages:
       }
     engines: { node: '>=6.9.0' }
 
+  '@babel/traverse@8.1.8':
+    resolution:
+      {
+        integrity: sha512-vQWYv4POkUnxVKHzKnpuBdwGkDRo6e1mIwoXEVJFknD1j9cHQ6IMkELzKdwvLAVQwbthDemHYe+HeIGxlHUaFA==,
+      }
+    engines: { node: ^22.18.0 || >=24.11.0 }
+
   '@babel/types@7.29.20':
     resolution:
       {
         integrity: sha512-Ba/6lOf3owPUZdMZL2e28M8VRCJ9MTC8Kni0sIdTAneihvp+frPRIuVDBMktmpx2Wpk74ZH7OYQ+SZq+KN58Kg==,
       }
     engines: { node: '>=6.9.0' }
+
+  '@babel/types@8.1.8':
+    resolution:
+      {
+        integrity: sha512-w3mTVpalNxUkJYefGAdlRZv+58cxy/DbyR1/78a98hZosWRkGxWGy4Kj4kuMxB0N25vOrKo26G1TU4N+43Loqw==,
+      }
+    engines: { node: ^22.18.0 || >=24.11.0 }
 
   '@bcoe/v8-coverage@0.2.3':
     resolution:
@@ -2911,6 +3114,18 @@ packages:
         integrity: sha512-F42g89Qd5oAWtp0k0nnSrjziAKza7w8SVT4mStc18LZMaRb4J1HQAHLCalEtDCxrTuksx7NU9qsmeLwpOfPqWw==,
       }
     engines: { node: ^18.18.0 || ^20.9.0 || >=21.1.0 }
+
+  '@eslint/js@10.0.1':
+    resolution:
+      {
+        integrity: sha512-zeR9k5pd4gxjZ0abRoIaxdc7I3nDktoXZk2qOv9gCNWx3mVwEn32VRhyLaRsDiJjTs0xq/T8mfPtyuXu7GWBcA==,
+      }
+    engines: { node: ^20.19.0 || ^22.13.0 || >=24 }
+    peerDependencies:
+      eslint: ^10.0.0
+    peerDependenciesMeta:
+      eslint:
+        optional: true
 
   '@eslint/object-schema@3.0.5':
     resolution:
@@ -4122,6 +4337,12 @@ packages:
         integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==,
       }
 
+  '@jridgewell/gen-mapping@0.4.0-beta.0':
+    resolution:
+      {
+        integrity: sha512-JdGNkbE4GlNPYQhM0L95fBQr7ctLZJ276QXQLTad4t1oSdnnCI3fDq9DW3BqYAWv8Wc3+HS+4Gsii1oPMCfz1w==,
+      }
+
   '@jridgewell/remapping@2.3.5':
     resolution:
       {
@@ -4640,6 +4861,12 @@ packages:
         integrity: sha512-K6uROf1LD88uDQqJCktA4yzL1YYAK6NgfsI0v/mTgyPKWsX1CnJ0XPSDhViejru1GcRkLWb8RlzFYJRqGUbaug==,
       }
 
+  '@types/convert-source-map@2.0.3':
+    resolution:
+      {
+        integrity: sha512-ag0BfJLZf6CQz8VIuRIEYQ5Ggwk/82uvTQf27RcpyDNbY0Vw49LIPqAxk5tqYfrCs9xDaIMvl4aj7ZopnYL8bA==,
+      }
+
   '@types/debug@4.1.13':
     resolution:
       {
@@ -4680,6 +4907,12 @@ packages:
     resolution:
       {
         integrity: sha512-dVd04UKsfpINUnK0yBoYHDF3xu7xVH4BuDotC/xGuycx4CgbP48X/KF/586bcObxT0HENHXEU8Nqtu6NR+eKhw==,
+      }
+
+  '@types/gensync@1.0.5':
+    resolution:
+      {
+        integrity: sha512-MbsRCT7mTikHwKZ0X+LVUTLRrZZRLipTuXEO9qOYO+zmjMVk81axyClMROf6uoPD9MRVu46bx8zoR0Ad9q3NAg==,
       }
 
   '@types/graceful-fs@4.1.9':
@@ -4728,6 +4961,12 @@ packages:
     resolution:
       {
         integrity: sha512-pk2B1NWalF9toCRu6gjBzR69syFjP4Od8WRAX+0mmf9lAjCRicLOWc+ZrxZHx/0XRjotgkF9t6iaMJ+aXcOdZQ==,
+      }
+
+  '@types/jsesc@3.0.3':
+    resolution:
+      {
+        integrity: sha512-YZZ9ZOAiiSVC6KApWd/fTCDTdTOOMiRU4Lq3/VSmXNPse8IvCVOn5kYRRLu900Ub1lTPurVZFI5unEqLDJR7wg==,
       }
 
   '@types/json-schema@7.0.15':
@@ -6989,6 +7228,13 @@ packages:
       }
     engines: { node: '>= 4' }
 
+  empathic@2.1.0:
+    resolution:
+      {
+        integrity: sha512-AnfC1ATldl49/cvZdLPDjBfrRNwbDO05aibiOtzQu3qtlbJtomNLhF30HEtn/7iBz50dlMECqATo3fG0LrdEgw==,
+      }
+    engines: { node: '>=14' }
+
   encodeurl@2.0.3:
     resolution:
       {
@@ -7658,6 +7904,13 @@ packages:
         integrity: sha512-y+dSAAo8rcx1/R6Z3XbZkNN2bou7nx+EhemVqSpklBZdLCxJbtCG4WnuGXrDanpFht8umbN0+4BLlf8wtDoLhg==,
       }
 
+  flru@1.0.2:
+    resolution:
+      {
+        integrity: sha512-kWyh8ADvHBFz6ua5xYOPnUroZTT/bwWfrCeL0Wj1dzG4/YOmOcfJ99W8dOVyyynJN35rZ9aCOtHChqQovV7yog==,
+      }
+    engines: { node: '>=6' }
+
   follow-redirects@1.16.3:
     resolution:
       {
@@ -7893,6 +8146,13 @@ packages:
     resolution:
       {
         integrity: sha512-oahGvuMGQlPw/ivIYBjVSrWAfWLBeku5tpPE2fOPLi+WHffIWbuh2tCjhyQhTBPMf5E9jDEH4FOmTYgYwbKwtQ==,
+      }
+    engines: { node: '>=18' }
+
+  globals@17.15.1:
+    resolution:
+      {
+        integrity: sha512-F38EYmQkyFjZRJYF47oJBW7OrGX7bwqDeMJVty5FjcsaP7yxt32w+cx+4unNrLBwfkGTiyDu1S+cHj+/ZL+7gQ==,
       }
     engines: { node: '>=18' }
 
@@ -8267,6 +8527,12 @@ packages:
       }
     engines: { node: '>=8' }
     hasBin: true
+
+  import-meta-resolve@4.2.0:
+    resolution:
+      {
+        integrity: sha512-Iqv2fzaTQN28s/FwZAoFq0ZSs/7hMAHJVX+w8PZl3cY19Pxk6jFFalxQoIfW2826i/fDLXv8IiEZRIT0lDuWcg==,
+      }
 
   imurmurhash@0.1.4:
     resolution:
@@ -8981,6 +9247,12 @@ packages:
       }
     hasBin: true
 
+  js-tokens@10.0.3:
+    resolution:
+      {
+        integrity: sha512-hnxC4JqFGFv1VxK/R5b7j+0IrrwQlaGkMk/QDe6Ft3J58/5EPrsIMuvjwoxGwtemG98IKH0XtgE1nBOxfImggA==,
+      }
+
   js-tokens@4.0.0:
     resolution:
       {
@@ -9677,10 +9949,10 @@ packages:
       }
     engines: { node: '>= 0.4' }
 
-  node-forge@1.4.5:
+  node-forge@1.4.6:
     resolution:
       {
-        integrity: sha512-z5BfO63F15VDXH2JaidFCClCyILPNIKoy1IewBTLXecAmQGNsSGbepQR+jOpam3QXvs94vj1VP6j6i4QtOojmA==,
+        integrity: sha512-TfSckJ2cQVc0278DYavJwgd0CZPs7RJQa+2C4djhAgfkw7WFUnSN6XxappCOylq55VBJKKI+7sHM5IdolkXjDg==,
       }
     engines: { node: '>= 6.13.0' }
 
@@ -9818,6 +10090,13 @@ packages:
       {
         integrity: sha512-PX1wu0AmAdPqOL1mWhqmlOd8kOIZQwGZw6rh7uby9fTc5lhaOWFLX3I6R1hrF9k3zUY40e6igsLGkDXK92LJNg==,
       }
+
+  obug@3.0.0:
+    resolution:
+      {
+        integrity: sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw==,
+      }
+    engines: { node: '>=12.20.0' }
 
   on-finished@2.4.2:
     resolution:
@@ -12579,6 +12858,13 @@ packages:
       }
     engines: { node: '>= 0.8' }
 
+  verkit@0.5.0:
+    resolution:
+      {
+        integrity: sha512-u4J1hr6Y+C/hit34GwL3eIcUf3wngT8TlYUjK7tk0jxydKLAq3sYvifjdTDA6U3KCKRcQCQDGf/srjxfZF3l7g==,
+      }
+    engines: { node: '>=18.12.0' }
+
   w3c-hr-time@1.0.2:
     resolution:
       {
@@ -13094,7 +13380,14 @@ snapshots:
       js-tokens: 4.0.0
       picocolors: 1.1.1
 
+  '@babel/code-frame@8.1.8':
+    dependencies:
+      '@babel/helper-validator-identifier': 8.1.8
+      js-tokens: 10.0.3
+
   '@babel/compat-data@7.29.17': {}
+
+  '@babel/compat-data@8.1.7': {}
 
   '@babel/core@7.29.21(supports-color@8.1.1)':
     dependencies:
@@ -13116,6 +13409,26 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  '@babel/core@8.1.9':
+    dependencies:
+      '@babel/code-frame': 8.1.8
+      '@babel/generator': 8.1.9
+      '@babel/helper-compilation-targets': 8.1.5
+      '@babel/helpers': 8.1.8
+      '@babel/parser': 8.1.9
+      '@babel/template': 8.1.5
+      '@babel/traverse': 8.1.8
+      '@babel/types': 8.1.8
+      '@types/convert-source-map': 2.0.3
+      '@types/gensync': 1.0.5
+      convert-source-map: 2.0.0
+      empathic: 2.1.0
+      gensync: 1.0.0-beta.2
+      import-meta-resolve: 4.2.0
+      json5: 2.2.3
+      obug: 3.0.0
+      verkit: 0.5.0
+
   '@babel/eslint-parser@7.29.20(@babel/core@7.29.21(supports-color@8.1.1))(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
@@ -13124,12 +13437,29 @@ snapshots:
       eslint-visitor-keys: 2.1.0
       semver: 6.3.2
 
+  '@babel/eslint-parser@8.1.8(@babel/core@8.1.9)(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))':
+    dependencies:
+      '@babel/core': 8.1.9
+      eslint: 10.17.0(jiti@1.21.7)(supports-color@8.1.1)
+      eslint-scope: 9.1.3
+      eslint-visitor-keys: 5.0.1
+      verkit: 0.5.0
+
   '@babel/generator@7.29.21':
     dependencies:
       '@babel/parser': 7.29.21
       '@babel/types': 7.29.20
       '@jridgewell/gen-mapping': 0.3.13
       '@jridgewell/trace-mapping': 0.3.31
+      jsesc: 3.1.0
+
+  '@babel/generator@8.1.9':
+    dependencies:
+      '@babel/parser': 8.1.9
+      '@babel/types': 8.1.8
+      '@jridgewell/gen-mapping': 0.4.0-beta.0
+      '@jridgewell/trace-mapping': 0.3.31
+      '@types/jsesc': 3.0.3
       jsesc: 3.1.0
 
   '@babel/helper-annotate-as-pure@7.29.17':
@@ -13143,6 +13473,14 @@ snapshots:
       browserslist: 4.30.0
       lru-cache: 5.1.1
       semver: 6.3.2
+
+  '@babel/helper-compilation-targets@8.1.5':
+    dependencies:
+      '@babel/compat-data': 8.1.7
+      '@babel/helper-validator-option': 8.1.5
+      browserslist: 4.30.0
+      flru: 1.0.2
+      verkit: 0.5.0
 
   '@babel/helper-create-class-features-plugin@7.29.20(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
@@ -13176,6 +13514,8 @@ snapshots:
       - supports-color
 
   '@babel/helper-globals@7.29.17': {}
+
+  '@babel/helper-globals@8.1.7': {}
 
   '@babel/helper-member-expression-to-functions@7.29.18(supports-color@8.1.1)':
     dependencies:
@@ -13234,9 +13574,15 @@ snapshots:
 
   '@babel/helper-string-parser@7.29.20': {}
 
+  '@babel/helper-string-parser@8.1.8': {}
+
   '@babel/helper-validator-identifier@7.29.20': {}
 
+  '@babel/helper-validator-identifier@8.1.8': {}
+
   '@babel/helper-validator-option@7.29.17': {}
+
+  '@babel/helper-validator-option@8.1.5': {}
 
   '@babel/helper-wrap-function@7.29.18(supports-color@8.1.1)':
     dependencies:
@@ -13251,9 +13597,18 @@ snapshots:
       '@babel/template': 7.29.17
       '@babel/types': 7.29.20
 
+  '@babel/helpers@8.1.8':
+    dependencies:
+      '@babel/template': 8.1.5
+      '@babel/types': 8.1.8
+
   '@babel/parser@7.29.21':
     dependencies:
       '@babel/types': 7.29.20
+
+  '@babel/parser@8.1.9':
+    dependencies:
+      '@babel/types': 8.1.8
 
   '@babel/plugin-bugfix-firefox-class-in-computed-class-key@7.29.17(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
@@ -13388,6 +13743,11 @@ snapshots:
       '@babel/core': 7.29.21(supports-color@8.1.1)
       '@babel/helper-plugin-utils': 7.29.17
 
+  '@babel/plugin-syntax-flow@7.29.17(@babel/core@8.1.9)':
+    dependencies:
+      '@babel/core': 8.1.9
+      '@babel/helper-plugin-utils': 7.29.17
+
   '@babel/plugin-syntax-import-assertions@7.29.17(@babel/core@7.29.21(supports-color@8.1.1))':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
@@ -13416,6 +13776,11 @@ snapshots:
   '@babel/plugin-syntax-jsx@7.29.17(@babel/core@7.29.21(supports-color@8.1.1))':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
+      '@babel/helper-plugin-utils': 7.29.17
+
+  '@babel/plugin-syntax-jsx@7.29.17(@babel/core@8.1.9)':
+    dependencies:
+      '@babel/core': 8.1.9
       '@babel/helper-plugin-utils': 7.29.17
 
   '@babel/plugin-syntax-logical-assignment-operators@7.10.4(@babel/core@7.29.21(supports-color@8.1.1))':
@@ -13769,6 +14134,17 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  '@babel/plugin-transform-react-jsx@7.29.17(@babel/core@8.1.9)(supports-color@8.1.1)':
+    dependencies:
+      '@babel/core': 8.1.9
+      '@babel/helper-annotate-as-pure': 7.29.17
+      '@babel/helper-module-imports': 7.29.17(supports-color@8.1.1)
+      '@babel/helper-plugin-utils': 7.29.17
+      '@babel/plugin-syntax-jsx': 7.29.17(@babel/core@8.1.9)
+      '@babel/types': 7.29.20
+    transitivePeerDependencies:
+      - supports-color
+
   '@babel/plugin-transform-react-pure-annotations@7.29.17(@babel/core@7.29.21(supports-color@8.1.1))':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
@@ -13983,6 +14359,12 @@ snapshots:
       '@babel/parser': 7.29.21
       '@babel/types': 7.29.20
 
+  '@babel/template@8.1.5':
+    dependencies:
+      '@babel/code-frame': 8.1.8
+      '@babel/parser': 8.1.9
+      '@babel/types': 8.1.8
+
   '@babel/traverse@7.29.20(supports-color@8.1.1)':
     dependencies:
       '@babel/code-frame': 7.29.20
@@ -13995,10 +14377,25 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  '@babel/traverse@8.1.8':
+    dependencies:
+      '@babel/code-frame': 8.1.8
+      '@babel/generator': 8.1.9
+      '@babel/helper-globals': 8.1.7
+      '@babel/parser': 8.1.9
+      '@babel/template': 8.1.5
+      '@babel/types': 8.1.8
+      obug: 3.0.0
+
   '@babel/types@7.29.20':
     dependencies:
       '@babel/helper-string-parser': 7.29.20
       '@babel/helper-validator-identifier': 7.29.20
+
+  '@babel/types@8.1.8':
+    dependencies:
+      '@babel/helper-string-parser': 8.1.8
+      '@babel/helper-validator-identifier': 8.1.8
 
   '@bcoe/v8-coverage@0.2.3': {}
 
@@ -14219,6 +14616,10 @@ snapshots:
       strip-json-comments: 3.1.1
     transitivePeerDependencies:
       - supports-color
+
+  '@eslint/js@10.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))':
+    optionalDependencies:
+      eslint: 10.17.0(jiti@1.21.7)(supports-color@8.1.1)
 
   '@eslint/object-schema@3.0.5': {}
 
@@ -15729,6 +16130,11 @@ snapshots:
       '@jridgewell/sourcemap-codec': 1.6.0
       '@jridgewell/trace-mapping': 0.3.31
 
+  '@jridgewell/gen-mapping@0.4.0-beta.0':
+    dependencies:
+      '@jridgewell/sourcemap-codec': 1.6.0
+      '@jridgewell/trace-mapping': 0.3.31
+
   '@jridgewell/remapping@2.3.5':
     dependencies:
       '@jridgewell/gen-mapping': 0.3.13
@@ -16050,6 +16456,8 @@ snapshots:
     dependencies:
       '@types/node': 26.6.12
 
+  '@types/convert-source-map@2.0.3': {}
+
   '@types/debug@4.1.13':
     dependencies:
       '@types/ms': 2.1.0
@@ -16084,6 +16492,8 @@ snapshots:
       '@types/qs': 6.15.1
       '@types/serve-static': 1.15.10
 
+  '@types/gensync@1.0.5': {}
+
   '@types/graceful-fs@4.1.9':
     dependencies:
       '@types/node': 26.6.12
@@ -16109,6 +16519,8 @@ snapshots:
   '@types/istanbul-reports@3.0.4':
     dependencies:
       '@types/istanbul-lib-report': 3.0.3
+
+  '@types/jsesc@3.0.3': {}
 
   '@types/json-schema@7.0.15': {}
 
@@ -17639,6 +18051,8 @@ snapshots:
 
   emojis-list@3.0.0: {}
 
+  empathic@2.1.0: {}
+
   encodeurl@2.0.3: {}
 
   enhanced-resolve@5.27.3:
@@ -17851,6 +18265,33 @@ snapshots:
       - jest
       - supports-color
 
+  eslint-config-react-app@7.0.1(@babel/plugin-syntax-flow@7.29.17(@babel/core@8.1.9))(@babel/plugin-transform-react-jsx@7.29.17(@babel/core@8.1.9)(supports-color@8.1.1))(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))(jest@27.5.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3):
+    dependencies:
+      '@babel/core': 7.29.21(supports-color@8.1.1)
+      '@babel/eslint-parser': 7.29.20(@babel/core@7.29.21(supports-color@8.1.1))(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
+      '@rushstack/eslint-patch': 1.16.1
+      '@typescript-eslint/eslint-plugin': 5.62.0(@typescript-eslint/parser@5.62.0(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript-eslint/parser': 5.62.0(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      babel-preset-react-app: 10.1.0(supports-color@8.1.1)
+      confusing-browser-globals: 1.0.11
+      eslint: 10.17.0(jiti@1.21.7)(supports-color@8.1.1)
+      eslint-plugin-flowtype: 8.0.3(@babel/plugin-syntax-flow@7.29.17(@babel/core@8.1.9))(@babel/plugin-transform-react-jsx@7.29.17(@babel/core@8.1.9)(supports-color@8.1.1))(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
+      eslint-plugin-import: 2.32.0(@typescript-eslint/parser@5.62.0(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))(supports-color@8.1.1)
+      eslint-plugin-jest: 25.7.0(@typescript-eslint/eslint-plugin@5.62.0(@typescript-eslint/parser@5.62.0(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))(jest@27.5.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      eslint-plugin-jsx-a11y: 6.10.2(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
+      eslint-plugin-react: 7.37.5(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
+      eslint-plugin-react-hooks: 4.6.2(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))
+      eslint-plugin-testing-library: 5.11.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+    optionalDependencies:
+      typescript: 6.0.3
+    transitivePeerDependencies:
+      - '@babel/plugin-syntax-flow'
+      - '@babel/plugin-transform-react-jsx'
+      - eslint-import-resolver-typescript
+      - eslint-import-resolver-webpack
+      - jest
+      - supports-color
+
   eslint-import-resolver-node@0.3.10(supports-color@8.1.1):
     dependencies:
       debug: 3.2.7(supports-color@8.1.1)
@@ -17883,6 +18324,14 @@ snapshots:
     dependencies:
       '@babel/plugin-syntax-flow': 7.29.17(@babel/core@7.29.21(supports-color@8.1.1))
       '@babel/plugin-transform-react-jsx': 7.29.17(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
+      eslint: 10.17.0(jiti@1.21.7)(supports-color@8.1.1)
+      lodash: 4.18.1
+      string-natural-compare: 3.0.1
+
+  eslint-plugin-flowtype@8.0.3(@babel/plugin-syntax-flow@7.29.17(@babel/core@8.1.9))(@babel/plugin-transform-react-jsx@7.29.17(@babel/core@8.1.9)(supports-color@8.1.1))(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1)):
+    dependencies:
+      '@babel/plugin-syntax-flow': 7.29.17(@babel/core@8.1.9)
+      '@babel/plugin-transform-react-jsx': 7.29.17(@babel/core@8.1.9)(supports-color@8.1.1)
       eslint: 10.17.0(jiti@1.21.7)(supports-color@8.1.1)
       lodash: 4.18.1
       string-natural-compare: 3.0.1
@@ -18300,6 +18749,8 @@ snapshots:
 
   flatted@3.6.1: {}
 
+  flru@1.0.2: {}
+
   follow-redirects@1.16.3(debug@4.4.3(supports-color@8.1.1)):
     optionalDependencies:
       debug: 4.4.3(supports-color@8.1.1)
@@ -18453,6 +18904,8 @@ snapshots:
       which: 1.3.1
 
   globals@14.0.0: {}
+
+  globals@17.15.1: {}
 
   globalthis@1.0.4:
     dependencies:
@@ -18679,6 +19132,8 @@ snapshots:
     dependencies:
       pkg-dir: 4.2.0
       resolve-cwd: 3.0.0
+
+  import-meta-resolve@4.2.0: {}
 
   imurmurhash@0.1.4: {}
 
@@ -19323,6 +19778,8 @@ snapshots:
 
   jiti@1.21.7: {}
 
+  js-tokens@10.0.3: {}
+
   js-tokens@4.0.0: {}
 
   js-yaml@3.15.3:
@@ -19699,7 +20156,7 @@ snapshots:
       object.entries: 1.1.9
       semver: 6.3.2
 
-  node-forge@1.4.5: {}
+  node-forge@1.4.6: {}
 
   node-int64@0.4.0: {}
 
@@ -19782,6 +20239,8 @@ snapshots:
       es-object-atoms: 1.1.2
 
   obuf@1.1.2: {}
+
+  obug@3.0.0: {}
 
   on-finished@2.4.2:
     dependencies:
@@ -20642,6 +21101,105 @@ snapshots:
       - webpack-plugin-serve
       - yaml
 
+  react-scripts@5.0.1(@babel/plugin-syntax-flow@7.29.17(@babel/core@8.1.9))(@babel/plugin-transform-react-jsx@7.29.17(@babel/core@8.1.9)(supports-color@8.1.1))(@types/babel__core@7.20.5)(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(debug@4.4.3(supports-color@8.1.1))(esbuild@0.28.2)(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))(html-minifier-terser@6.1.0)(react@19.3.1)(supports-color@8.1.1)(svgo@2.8.4)(type-fest@0.21.3)(typescript@6.0.3)(yaml@2.9.1):
+    dependencies:
+      '@babel/core': 7.29.21(supports-color@8.1.1)
+      '@pmmmwh/react-refresh-webpack-plugin': 0.5.17(react-refresh@0.11.0)(type-fest@0.21.3)(webpack-dev-server@4.15.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(webpack@5.114.4(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@2.8.4)))(webpack@5.114.4(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@2.8.4))
+      '@svgr/webpack': 5.5.0(supports-color@8.1.1)
+      babel-jest: 27.5.1(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
+      babel-loader: 8.4.1(@babel/core@7.29.21(supports-color@8.1.1))(webpack@5.114.4(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@2.8.4))
+      babel-plugin-named-asset-import: 0.3.8(@babel/core@7.29.21(supports-color@8.1.1))
+      babel-preset-react-app: 10.1.0(supports-color@8.1.1)
+      bfj: 7.1.0
+      browserslist: 4.30.0
+      camelcase: 6.3.0
+      case-sensitive-paths-webpack-plugin: 2.4.0
+      css-loader: 6.11.0(webpack@5.114.4(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@2.8.4))
+      css-minimizer-webpack-plugin: 3.4.1(clean-css@5.3.3)(csso@4.2.0)(esbuild@0.28.2)(webpack@5.114.4(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@2.8.4))
+      dotenv: 10.0.0
+      dotenv-expand: 5.1.0
+      eslint: 10.17.0(jiti@1.21.7)(supports-color@8.1.1)
+      eslint-config-react-app: 7.0.1(@babel/plugin-syntax-flow@7.29.17(@babel/core@8.1.9))(@babel/plugin-transform-react-jsx@7.29.17(@babel/core@8.1.9)(supports-color@8.1.1))(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))(jest@27.5.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+      eslint-webpack-plugin: 3.2.0(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))(webpack@5.114.4(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@2.8.4))
+      file-loader: 6.2.0(webpack@5.114.4(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@2.8.4))
+      fs-extra: 10.1.0
+      html-webpack-plugin: 5.6.8(webpack@5.114.4(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@2.8.4))
+      identity-obj-proxy: 3.0.0
+      jest: 27.5.1(supports-color@8.1.1)
+      jest-resolve: 27.5.1
+      jest-watch-typeahead: 1.1.0(jest@27.5.1(supports-color@8.1.1))
+      mini-css-extract-plugin: 2.10.2(webpack@5.114.4(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@2.8.4))
+      postcss: 8.5.35
+      postcss-flexbugs-fixes: 5.0.2(postcss@8.5.35)
+      postcss-loader: 6.2.1(postcss@8.5.35)(webpack@5.114.4(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@2.8.4))
+      postcss-normalize: 10.0.1(browserslist@4.30.0)(postcss@8.5.35)
+      postcss-preset-env: 7.8.3(postcss@8.5.35)
+      prompts: 2.4.2
+      react: 19.3.1
+      react-app-polyfill: 3.0.0
+      react-dev-utils: 12.0.1(eslint@10.17.0(jiti@1.21.7)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)(webpack@5.114.4(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@2.8.4))
+      react-refresh: 0.11.0
+      resolve: 1.22.14
+      resolve-url-loader: 4.0.0
+      sass-loader: 12.6.0(webpack@5.114.4(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@2.8.4))
+      semver: 7.8.6
+      source-map-loader: 3.0.2(webpack@5.114.4(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@2.8.4))
+      style-loader: 3.3.4(webpack@5.114.4(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@2.8.4))
+      tailwindcss: 3.4.19(yaml@2.9.1)
+      terser-webpack-plugin: 5.6.1(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.35)(webpack@5.114.4(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@2.8.4))
+      webpack: 5.114.4(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@2.8.4)
+      webpack-dev-server: 4.15.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)(webpack@5.114.4(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@2.8.4))
+      webpack-manifest-plugin: 4.1.1(webpack@5.114.4(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@2.8.4))
+      workbox-webpack-plugin: 6.6.0(@types/babel__core@7.20.5)(supports-color@8.1.1)(webpack@5.114.4(clean-css@5.3.3)(cssnano@5.1.15(postcss@8.5.35))(csso@4.2.0)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@2.8.4))
+    optionalDependencies:
+      fsevents: 2.3.3
+      typescript: 6.0.3
+    transitivePeerDependencies:
+      - '@babel/plugin-syntax-flow'
+      - '@babel/plugin-transform-react-jsx'
+      - '@minify-html/node'
+      - '@napi-rs/image'
+      - '@parcel/css'
+      - '@rspack/core'
+      - '@swc/core'
+      - '@swc/css'
+      - '@swc/html'
+      - '@types/babel__core'
+      - '@types/webpack'
+      - bufferutil
+      - canvas
+      - clean-css
+      - cssnano
+      - csso
+      - debug
+      - esbuild
+      - eslint-import-resolver-typescript
+      - eslint-import-resolver-webpack
+      - fibers
+      - html-minifier-terser
+      - imagemin
+      - lightningcss
+      - node-notifier
+      - node-sass
+      - rework
+      - rework-visit
+      - sass
+      - sass-embedded
+      - sharp
+      - sockjs-client
+      - supports-color
+      - svgo
+      - ts-node
+      - tsx
+      - type-fest
+      - uglify-js
+      - utf-8-validate
+      - vue-template-compiler
+      - webpack-cli
+      - webpack-hot-middleware
+      - webpack-plugin-serve
+      - yaml
+
   react@19.3.1: {}
 
   read-cache@1.0.2: {}
@@ -20894,7 +21452,7 @@ snapshots:
   selfsigned@2.4.1:
     dependencies:
       '@types/node-forge': 1.3.14
-      node-forge: 1.4.5
+      node-forge: 1.4.6
 
   semver@6.3.2: {}
 
@@ -21628,6 +22186,8 @@ snapshots:
       source-map: 0.7.6
 
   vary@1.1.2: {}
+
+  verkit@0.5.0: {}
 
   w3c-hr-time@1.0.2:
     dependencies:

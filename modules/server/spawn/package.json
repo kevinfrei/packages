@@ -61,5 +61,9 @@
     "bun": "^1.0.0",
     "deno": "^1.0.0"
   },
-  "sideEffects": false
+  "sideEffects": false,
+  "dependencies": {
+    "@eslint/js": "^10.0.1",
+    "globals": "^17.15.1"
+  }
 }

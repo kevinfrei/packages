@@ -57,6 +57,7 @@ export function ParseFile(cue: string[]): File | string {
             artist: lastArtist,
             start: lastStart,
           });
+          // eslint-disable-next-line no-useless-assignment
           lastTrack = '';
           lastTitle = '';
           lastArtist = '';
