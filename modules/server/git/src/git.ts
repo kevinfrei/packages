@@ -7,8 +7,8 @@ import {
   chkObjectOf,
   isFunction,
   isRegex,
-  typecheck,
 } from '@freik/typechk';
+import type { typecheck } from '@freik/typechk';
 
 const exec = promisify(execOld);
 type FilterFn = (name: string) => boolean;

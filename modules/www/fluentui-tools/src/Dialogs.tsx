@@ -10,7 +10,7 @@ import {
   Text,
   TextField,
 } from '@fluentui/react';
-import { DialogData } from '@freik/react-tools';
+import type { DialogData } from '@freik/react-tools';
 
 export type TextInputProps = {
   data: DialogData;

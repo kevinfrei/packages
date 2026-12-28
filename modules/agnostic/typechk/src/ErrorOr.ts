@@ -10,6 +10,7 @@ export const isError = chkObjectOfExactType<ErrorVal>({
   errors: isFunction,
   [Symbol.toPrimitive]: isFunction,
 });
+export const chkError = isError;
 
 export function MakeError(
   error: string | string[] | ErrorVal,

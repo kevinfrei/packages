@@ -51,11 +51,11 @@
     "debug": "catalog:"
   },
   "devDependencies": {
+    "@babel/eslint-parser": "catalog:dev",
     "@types/bun": "catalog:dev",
     "@types/debug": "catalog:dev",
     "@typescript-eslint/eslint-plugin": "catalog:dev",
     "@typescript-eslint/parser": "catalog:dev",
-    "babel-eslint": "catalog:dev",
     "eslint": "catalog:dev",
     "eslint-config-prettier": "catalog:dev",
     "typedoc": "catalog:dev",

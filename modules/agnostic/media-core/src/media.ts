@@ -1,9 +1,5 @@
-import {
-  chkObjectOfType,
-  hasStrField,
-  isString,
-  typecheck,
-} from '@freik/typechk';
+import { chkObjectOfType, hasStrField, isString } from '@freik/typechk';
+import type { typecheck } from '@freik/typechk';
 
 import {
   Attributes,

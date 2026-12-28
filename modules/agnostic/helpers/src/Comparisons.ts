@@ -104,7 +104,7 @@ export function ValEqual(x: unknown, y: unknown): boolean {
     return isSet(y) ? SetEqual(x, y) : false;
   }
   if (isObjectNonNull(x)) {
-    return isObjectNonNull(y) ? ObjEqual(x, y) : false;
+    return isObjectNonNull(y) ? ObjEqual(x as object, y as object) : false;
   }
   return false;
 }

@@ -10,7 +10,7 @@ import * as path from 'path';
 import { Path } from '@freik/files';
 import { SpawnRes, SpawnResSync } from '@freik/spawn';
 
-import type { Decoder, DecoderAsync } from './index.js';
+import type { Decoder, DecoderAsync } from './types.js';
 
 const Mp3: Decoder = (inputFile, outputFile) =>
   SpawnResSync('lame', ['--quiet', '--decode', inputFile, outputFile]);

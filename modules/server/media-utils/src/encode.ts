@@ -10,9 +10,10 @@ import {
   hasStrField,
   isNumberOrString,
   isObject,
+  isString,
 } from '@freik/typechk';
 
-import type { Encoder, EncoderAsync } from './index.js';
+import type { Encoder, EncoderAsync } from './types.js';
 
 function prefixObj(str: string, obj: { [key: string]: string }): string[] {
   const res: string[] = [];
@@ -64,13 +65,33 @@ const makeFfmpegArgs = (
   outputFilename: string,
   options?: Attributes,
   attrs?: Attributes | SimpleMetadata,
-  _coverImage?: string,
+  coverImage?: string,
 ): string[] => {
   // plus '-c:a', 'aac', '-cutoff', '16000'  in some world
-  let args: string[] = ['-i', inputFile, '-vn'];
-  if (options && (_coverImage || !_coverImage)) {
-    args = [...args, ...prefixObj('-', options)];
-  }
+  const maybeCoverArg = isString(coverImage)
+    ? [
+        '-i',
+        coverImage,
+        '-map',
+        '0:a:0',
+        '-map',
+        '1:v:0',
+        '-vf',
+        'scale=600:600:force_original_aspect_ratio=decrease',
+        '-c:v',
+        'mjpeg',
+        '-q:v',
+        '4',
+        '-disposition:v:0',
+        'attached_pic',
+      ]
+    : ['-map', '0:a:0'];
+  const args: string[] = [
+    '-i',
+    inputFile,
+    ...maybeCoverArg,
+    ...(options ? prefixObj('-', options) : []),
+  ];
   if (attrs) {
     for (const elem in attrs) {
       if (hasStrField(attrs, elem)) {

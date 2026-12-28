@@ -9,19 +9,19 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@fluentui/react-components": "^9.74.1",
-    "@fluentui/react-hooks": "^8.10.2",
-    "@fluentui/react-icons": "^2.0.330",
+    "@fluentui/react-components": "^9.75.3",
+    "@fluentui/react-hooks": "^8.10.4",
+    "@fluentui/react-icons": "^2.0.348",
     "@freik/fluent9-tools": "link:@freik/fluent9-tools",
     "@freik/react-tools": "link:@freik/react-tools",
     "@freik/typechk": "link:@freik/typechk",
     "@types/bun": "latest",
-    "@types/react": "^19.2.17",
-    "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^6.0.2",
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "typescript": "^6.0.3",
-    "vite": "^8.0.16"
+    "vite": "^8.4.6"
   }
 }

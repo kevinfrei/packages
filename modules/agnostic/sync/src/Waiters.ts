@@ -1,7 +1,8 @@
 // Overall, I think I'd rather pass in a function to be invoked, rather than
 // expect the caller gets the cleanup right
 
-import { Container, MakeQueue } from '@freik/containers';
+import { MakeQueue } from '@freik/containers';
+import type { Container } from '@freik/containers';
 import SeqNum from '@freik/seqnum';
 
 import { Sleep, Waiter } from './Utils.js';
