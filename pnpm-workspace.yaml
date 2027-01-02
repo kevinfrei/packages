@@ -5,25 +5,24 @@ packages:
   - modules/www/*
 
 allowBuilds:
-  '@freik/is-hidden-file': true
   core-js: true
   core-js-pure: true
   esbuild: true
-
+  koffi: true
 catalog:
   '@fluentui/react': '^8.125.11'
   '@fluentui/react-components': '^9.75.3'
   '@fluentui/react-hooks': '^8.10.4'
   '@fluentui/react-icons': '^2.0.348'
-  '@freik/is-hidden-file': '^1.13.2'
+  '@freik/is-hidden-file': '^2.1.0'
   debug: '^4.4.0'
-  music-metadata: '^13.9.0'
+  music-metadata: '^13.12.1'
   react: '^19.3.1'
   react-dom: '^19.3.1'
 
 catalogs:
   dev:
-    '@babel/eslint-parser': '^7.29.20'
+    '@babel/eslint-parser': '^8.1.8'
     '@eslint/eslintrc': '^3.3.7'
     '@freik/workspace': '^0.8.1'
     '@happy-dom/global-registrator': '^21.0.4'
@@ -37,16 +36,16 @@ catalogs:
     '@types/react': '^19.3.4'
     '@types/react-dom': '^19.3.0'
     '@types/react-test-renderer': '^19.3.1'
-    '@typescript-eslint/eslint-plugin': '^8.77.0'
-    '@typescript-eslint/parser': '^8.77.0'
+    '@typescript-eslint/eslint-plugin': '^8.79.0'
+    '@typescript-eslint/parser': '^8.79.0'
     esbuild: '^0.28.2'
     eslint: '^10.17.0'
-    eslint-config-prettier: '^10.2.0'
+    eslint-config-prettier: '^10.3.0'
     eslint-plugin-import: '^2.32.0'
     eslint-plugin-jsx-a11y: '^6.10.2'
     eslint-plugin-prettier: '^5.5.7'
     eslint-plugin-react: '^7.37.5'
-    eslint-plugin-react-hooks: '^7.0.1'
+    eslint-plugin-react-hooks: '^7.1.1'
     happy-dom: '^21.0.4'
     madge: '^8.0.0'
     prettier: '^3.10.3'
@@ -54,6 +53,10 @@ catalogs:
     react-dom: '^19.3.1'
     react-scripts: '^5.0.1'
     typedoc: '^0.28.20'
-    typedoc-plugin-markdown: '^4.14.1'
+    typedoc-plugin-markdown: '^4.14.2'
     typescript: '^6.0.3'
-    typescript-eslint: '^8.77.0'
+    typescript-eslint: '^8.79.0'
+
+minimumReleaseAgeExclude:
+  - '@freik/is-hidden-file@2.1.0'
+  - music-metadata@13.12.1
